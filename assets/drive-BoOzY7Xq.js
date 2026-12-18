@@ -1,0 +1,1 @@
+import{i as e}from"./dynamicTexture.pure-DXZ4xwfe.js";e();function t(){return{bar:2,contacts:13,locked:!1,key:!1,charge:0,stage:`idle`,shaft:0,train:0,pumps:[,,,,,].fill(0),boost:[,,,,,].fill(0),coils:Array(8).fill(!1),lamps:[!0,!0],test:0,vent:0,flash:0,echo:!1}}var n=(e,t)=>!!(e&1<<t);export{t as n,n as t};

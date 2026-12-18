@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#0b1014">
+    <link rel="icon" href="../../mark.svg">
+    <title>Future Machine · 光电试验台</title>
+    <script type="module" crossorigin src="../../assets/index-BnNeRh6b.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/observable.pure-B5E8yEYx.js">
+    <link rel="modulepreload" crossorigin href="../../assets/internalTexture-_3v9niSp.js">
+    <link rel="modulepreload" crossorigin href="../../assets/engineStore-e38OvQA7.js">
+    <link rel="modulepreload" crossorigin href="../../assets/logger-CuBYPcDK.js">
+    <link rel="modulepreload" crossorigin href="../../assets/rolldown-runtime-P3Pd_6ND.js">
+    <link rel="modulepreload" crossorigin href="../../assets/shaderStore-D-XQlhUT.js">
+    <link rel="modulepreload" crossorigin href="../../assets/precisionDate-CfCevjl-.js">
+    <link rel="modulepreload" crossorigin href="../../assets/devTools-D4fjmw7v.js">
+    <link rel="modulepreload" crossorigin href="../../assets/timingTools-H13IhGLh.js">
+    <link rel="modulepreload" crossorigin href="../../assets/performanceConfigurator-UtxC_Odd.js">
+    <link rel="modulepreload" crossorigin href="../../assets/thinEngine.pure-0HFjFKIw.js">
+    <link rel="modulepreload" crossorigin href="../../assets/abstractEngine.renderPass.pure-BYzCRQID.js">
+    <link rel="modulepreload" crossorigin href="../../assets/preload-helper-DUTjbZNf.js">
+    <link rel="modulepreload" crossorigin href="../../assets/abstractEngine.texture.pure-HRgYlRBO.js">
+    <link rel="modulepreload" crossorigin href="../../assets/webRequest-DPjYHLrd.js">
+    <link rel="modulepreload" crossorigin href="../../assets/halfFloat-hzCkQMvK.js">
+    <link rel="modulepreload" crossorigin href="../../assets/bufferUtils-CVRezHdd.js">
+    <link rel="modulepreload" crossorigin href="../../assets/typeStore-Cu_sj2zM.js">
+    <link rel="modulepreload" crossorigin href="../../assets/guid-BXdVC_j_.js">
+    <link rel="modulepreload" crossorigin href="../../assets/tools.pure-C-WX0tTN.js">
+    <link rel="modulepreload" crossorigin href="../../assets/abstractEngine.lazyClear.pure-e1-qIZ56.js">
+    <link rel="modulepreload" crossorigin href="../../assets/perfCounter-B2lbLu1_.js">
+    <link rel="modulepreload" crossorigin href="../../assets/buffer.pure-CwttpgJo.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.scalar.functions-JEaEAUnn.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.vector.pure-DHMKU5mc.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.axis-fgTZ2cd5.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.color.pure-lvugcEXk.js">
+    <link rel="modulepreload" crossorigin href="../../assets/smartArray-BRfcgNbX.js">
+    <link rel="modulepreload" crossorigin href="../../assets/decorators-14WLsVwS.js">
+    <link rel="modulepreload" crossorigin href="../../assets/decorators.serialization-Baob1P1D.js">
+    <link rel="modulepreload" crossorigin href="../../assets/uniformBuffer-DJXGpoDW.js">
+    <link rel="modulepreload" crossorigin href="../../assets/boundingInfo-Bwa6AG38.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.plane-BYZ8xzQf.js">
+    <link rel="modulepreload" crossorigin href="../../assets/lightConstants-CVIBiHRa.js">
+    <link rel="modulepreload" crossorigin href="../../assets/scene.pure-BR4fGhjS.js">
+    <link rel="modulepreload" crossorigin href="../../assets/baseTexture.pure-CaaV8xSw.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.viewport-Cp0w6PSE.js">
+    <link rel="modulepreload" crossorigin href="../../assets/node-G42BIMqP.js">
+    <link rel="modulepreload" crossorigin href="../../assets/texture.pure-BIuhZHgg.js">
+    <link rel="modulepreload" crossorigin href="../../assets/drawWrapper-DPv4KIJB.js">
+    <link rel="modulepreload" crossorigin href="../../assets/material.pure-D7Q6g1o2.js">
+    <link rel="modulepreload" crossorigin href="../../assets/imageProcessing-DtqxJgre.js">
+    <link rel="modulepreload" crossorigin href="../../assets/material.detailMapConfiguration-DURGK9Bg.js">
+    <link rel="modulepreload" crossorigin href="../../assets/dynamicTexture.pure-DXZ4xwfe.js">
+    <link rel="modulepreload" crossorigin href="../../assets/math.color-RJumOkWK.js">
+    <link rel="modulepreload" crossorigin href="../../assets/effectRenderer.pure-BTeefZIX.js">
+    <link rel="modulepreload" crossorigin href="../../assets/postProcess.pure-BAU5pjjD.js">
+    <link rel="modulepreload" crossorigin href="../../assets/brdfTextureTools-CwG2AlMf.js">
+    <link rel="modulepreload" crossorigin href="../../assets/pbrMaterial.pure-CqqHTToS.js">
+    <link rel="modulepreload" crossorigin href="../../assets/pbrMaterial-CvesP4EA.js">
+    <link rel="modulepreload" crossorigin href="../../assets/blurPostProcess.pure-CRcbkPZV.js">
+    <link rel="modulepreload" crossorigin href="../../assets/optics-DSSR9OWt.js">
+    <link rel="modulepreload" crossorigin href="../../assets/cylinderBuilder-CovJVD5d.js">
+    <link rel="stylesheet" crossorigin href="../../assets/optics-BeFqTnQT.css">
+  </head>
+  <body>
+    <canvas id="viewport" aria-label="光电试验台三维视图，可拖动旋转、滚轮缩放" tabindex="0"></canvas>
+    <div id="loading" role="status"><img src="../../mark.svg" alt=""><span>正在准备试验台…</span></div>
+    <main id="hud" hidden>
+      <header>
+        <div class="brand"><img src="../../mark.svg" alt=""><div>FUTURE MACHINE<small>光电试验台 <i></i> Nº 01</small></div></div>
+        <div class="telemetry"><span id="api"></span><span id="rate"></span></div>
+        <button id="settings" title="画面设置" aria-label="画面设置" aria-controls="options" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M3 7h8m4 0h6M3 17h3m4 0h11"/><circle cx="13" cy="7" r="2.3"/><circle cx="8" cy="17" r="2.3"/></svg>
+        </button>
+      </header>
+      <section id="options" hidden aria-label="画面设置">
+        <h1>画面设置</h1>
+        <h2>渲染质量</h2>
+        <div class="group" role="group" aria-label="渲染质量">
+          <button data-quality="low">节能</button><button data-quality="medium">均衡</button><button data-quality="high">精细</button>
+        </div>
+        <h2>帧率上限</h2>
+        <div class="group" role="group" aria-label="帧率上限">
+          <button data-fps="30">30 FPS</button><button data-fps="60">60 FPS</button><button data-fps="120">120 FPS</button>
+        </div>
+        <label><input type="checkbox" id="bake" checked>静态光照贴图</label>
+        <label><input type="checkbox" id="shadows" checked>实时阴影</label>
+        <p id="info"></p>
+        <p>按 1 / 2 / 3 切换视角　·　H 隐藏界面</p>
+      </section>
+      <footer>
+        <button id="power" aria-pressed="true" title="切换灯丝电源">
+          <svg viewBox="0 0 24 24"><path d="M12 2v9M6.9 5.5a9 9 0 1 0 10.2 0"/></svg><span>灯丝电源</span>
+        </button>
+        <nav aria-label="试验台视角">
+          <button data-view="overview" title="全景 (1)">
+            <svg viewBox="0 0 24 24"><path d="M3 9V5h5m8 0h5v4m0 6v4h-5M8 19H3v-4"/><circle cx="12" cy="12" r="3"/></svg>全景
+          </button>
+          <button data-view="eye" title="第一人称 (2)">
+            <svg viewBox="0 0 24 24"><path d="M1.5 12Q12-2 22.5 12 12 26 1.5 12Z"/><circle cx="12" cy="12" r="3.3"/></svg>第一人称
+          </button>
+          <button data-view="detail" title="灯管近景 (3)">
+            <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6m-14-11h6m-3-3v6"/></svg>灯管近景
+          </button>
+        </nav>
+        <div class="hint"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 7v3"/></svg>拖动旋转　滚轮缩放</div>
+      </footer>
+    </main>
+  </body>
+</html>
